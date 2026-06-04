@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- css link -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <!-- Bootstrap link -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <!-- Google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <!-- Header start -->
+  <header>
+    <nav class="navbar navbar-expand-md bg-black">
+      <div class="container-fluid">
+        <a class="navbar-brand" href=""><img src="image/logo.svg" alt="" class="object-fit-contain"></a>
+        <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars open"></i>
+          <i class="fa-solid fa-xmark close"></i>
+        </button>
+        <div class="collapse navbar-collapse " id="navbarNav">
+          <ul class="navbar-nav justify-content-center">
+            <li class="nav-item">
+              <a class="nav-link text-white active" aria-current="page" href="">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#recipe">Recipes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#instagram">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#inbox">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#about">About us</a>
+            </li>
+          </ul>
+          <div class="right d-flex gap-3">
+            <a href="" class="text-white"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="" class="text-white"><i class="fa-brands fa-instagram"></i></a>
+            <a href="" class="text-white"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- Header end -->
+
+  <!-- Main start -->
+  <main>
+    <!-- Banner start -->
+    <section id="banner">
+      <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="container position-relative">
+              <div class="banner-text text-white">
+                <div
+                  class="recipe d-flex justify-content-center align-items-center gap-2 bg-dark text-white py-1 px-2 rounded-pill mb-3">
+                  <img src="image/recipe.png" alt="" class="object-fit-contain"> <span class="fw-bold">Hot
+                    Recipes</span></div>
+                <h1 class="fw-bold mb-3">Enjoy <span class="highlight">Healthy</span> and <span
+                    class="highlight">Delicious</span> Food</h1>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iusto officia ullam libero voluptatibus.
+                  Tempore, quo repellat dicta sint consequatur consequuntur!</p>
+                <div class="d-flex gap-3 mt-4">
+                  <div class="d-flex align-items-center gap-2 bg-dark py-1 px-2 rounded-pill"><i
+                      class="fa-solid fa-stopwatch"></i> 30 Minutes</div>
+                  <div class="d-flex align-items-center gap-2 bg-dark py-1 px-2 rounded-pill"><i
+                      class="fa-solid fa-utensils"></i> Chicken</div>
+                </div>
+                <div class="d-flex align-items-center gap-3 mt-5 justify-content-between flex-wrap">
+                  <div class="people d-flex align-items-center gap-2">
+                    <div class="image">
+                      <img src="image/chef-small.png" alt="" class="rounded-circle">
+                    </div>
+                    <div>
+                      <h6 class="fw-bold mb-1">John Smith</h6>
+                      <p class="mb-0">01 August 2025</p>
+                    </div>
+                  </div>
+                  <div
+                    class="video d-flex gap-2 align-items-center justify-content-center bg-white rounded-5 text-black fw-bold">
+                    <span>View Recipes</span> <a href=""><i class="fa-solid fa-circle-play fs-3"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="container position-relative">
+              <div class="banner-text text-white">
+                <div
+                  class="recipe d-flex justify-content-center align-items-center gap-2 bg-dark text-white py-1 px-2 rounded-pill mb-3">
+                  <img src="image/recipe.png" alt="" class="object-fit-contain"> <span class="fw-bold">Hot
+                    Recipes</span></div>
+                <h1 class="fw-bold mb-3">Enjoy <span class="highlight">Healthy</span> and <span
+                    class="highlight">Delicious</span> Food</h1>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iusto officia ullam libero voluptatibus.
+                  Tempore, quo repellat dicta sint consequatur consequuntur!</p>
+                <div class="d-flex gap-3 mt-4">
+                  <div class="d-flex align-items-center gap-2 bg-dark py-1 px-2 rounded-pill"><i
+                      class="fa-solid fa-stopwatch"></i> 30 Minutes</div>
+                  <div class="d-flex align-items-center gap-2 bg-dark py-1 px-2 rounded-pill"><i
+                      class="fa-solid fa-utensils"></i> Chicken</div>
+                </div>
+                <div class="d-flex align-items-center gap-3 mt-5 justify-content-between flex-wrap">
+                  <div class="people d-flex align-items-center gap-2">
+                    <div class="image">
+                      <img src="image/chef-small.png" alt="" class="rounded-circle">
+                    </div>
+                    <div>
+                      <h6 class="fw-bold mb-1">John Smith</h6>
+                      <p class="mb-0">01 August 2025</p>
+                    </div>
+                  </div>
+                  <div
+                    class="video d-flex gap-2 align-items-center justify-content-center bg-white rounded-5 text-black fw-bold">
+                    <span>View Recipes</span> <a href=""><i class="fa-solid fa-circle-play fs-3"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="container position-relative">
+              <div class="banner-text text-white">
+                <div
+                  class="recipe d-flex justify-content-center align-items-center gap-2 bg-dark text-white py-1 px-2 rounded-pill mb-3">
+                  <img src="image/recipe.png" alt="" class="object-fit-contain"> <span class="fw-bold">Hot
+                    Recipes</span></div>
+                <h1 class="fw-bold mb-3">Enjoy <span class="highlight">Healthy</span> and <span
+                    class="highlight">Delicious</span> Food</h1>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iusto officia ullam libero voluptatibus.
+                  Tempore, quo repellat dicta sint consequatur consequuntur!</p>
+                <div class="d-flex gap-3 mt-4">
+                  <div class="d-flex align-items-center gap-2 bg-dark py-1 px-2 rounded-pill"><i
+                      class="fa-solid fa-stopwatch"></i> 30 Minutes</div>
+                  <div class="d-flex align-items-center gap-2 bg-dark py-1 px-2 rounded-pill"><i
+                      class="fa-solid fa-utensils"></i> Chicken</div>
+                </div>
+                <div class="d-flex align-items-center gap-3 mt-5 justify-content-between flex-wrap">
+                  <div class="people d-flex align-items-center gap-2">
+                    <div class="image">
+                      <img src="image/chef-small.png" alt="" class="rounded-circle">
+                    </div>
+                    <div>
+                      <h6 class="fw-bold mb-1">John Smith</h6>
+                      <p class="mb-0">01 August 2025</p>
+                    </div>
+                  </div>
+                  <div
+                    class="video d-flex gap-2 align-items-center justify-content-center bg-white rounded-5 text-black fw-bold">
+                    <span>View Recipes</span> <a href=""><i class="fa-solid fa-circle-play fs-3"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-control-wrapper">
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+
+        </div>
+      </div>
+    </section>
+    <!-- Banner end -->
+
+    <!-- Catagory start -->
+    <section id="catagory">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-sm-5 mb-4">
+          <h2 class="fw-bold mb-0">Catagories</h2>
+          <button type="button" class="btn bg-info-subtle fw-semibold">View All Catagories</button>
+        </div>
+        <div class="row gy-4">
+          <div class="col-lg-2 col-md-3 col-sm-4">
+            <div class="catagory-card1 d-flex flex-column align-items-center p-3 rounded-4">
+              <div class="image mb-3"><img src="image/sushi.png" alt="" class="object-fit-contain"></div>
+              <h6 class="fw-bold">Breakfast</h6>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4">
+            <div class="catagory-card2 d-flex flex-column align-items-center p-3 rounded-4">
+              <div class="image mb-3"><img src="image/lettuce.png" alt="" class="object-fit-contain"></div>
+              <h6 class="fw-bold">Vegan</h6>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4">
+            <div class="catagory-card3 d-flex flex-column align-items-center p-3 rounded-4">
+              <div class="image mb-3"><img src="image/meat.png" alt="" class="object-fit-contain"></div>
+              <h6 class="fw-bold">Meat</h6>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4">
+            <div class="catagory-card4 d-flex flex-column align-items-center p-3 rounded-4">
+              <div class="image mb-3"><img src="image/cake.png" alt="" class="object-fit-contain"></div>
+              <h6 class="fw-bold">Dessert</h6>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4">
+            <div class="catagory-card5 d-flex flex-column align-items-center p-3 rounded-4">
+              <div class="image mb-3"><img src="image/sandwich.png" alt="" class="object-fit-contain"></div>
+              <h6 class="fw-bold">Lunch</h6>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-3 col-sm-4">
+            <div class="catagory-card6 d-flex flex-column align-items-center p-3 rounded-4">
+              <div class="image mb-3"><img src="image/chocolate.png" alt="" class="object-fit-contain"></div>
+              <h6 class="fw-bold">Chocolate</h6>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Catagory end -->
+
+    <!-- Recipe start -->
+    <section id="recipe">
+      <div class="container">
+        <div class="top text-center mx-auto mb-sm-5 mb-4">
+          <h2 class="fw-bold mb-3">Simple and tasty recipes</h2>
+          <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut, recusandae adipisci aliquid placeat non
+            perspiciatis ea, dolorum fuga nihil, quis fugiat?</p>
+        </div>
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/burger.jpg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart highlight"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h5 class="fw-bold">Big and Juicy Wagyu Beef Cheeseburger</h5>
+                <div class="d-flex gap-3 mt-sm-4 mt-3">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/fish.jpg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart heart"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h5 class="fw-bold">Fresh Lime Roasted Salmon with Ginger Sauce</h5>
+                <div class="d-flex gap-3 mt-sm-4 mt-3">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/pancake.jpg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart heart"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h5 class="fw-bold">Strawberry Oatmeal Pancake with Honey Syrup</h5>
+                <div class="d-flex gap-3 mt-sm-4 mt-3">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/salad.jpg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart highlight"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h5 class="fw-bold">Fresh and Healthy Mixed Mayonnaise Salad</h5>
+                <div class="d-flex gap-3 mt-sm-4 mt-3">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/meatball.jpg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart highlight"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h5 class="fw-bold">Chicken Meatballs with Cream Cheese</h5>
+                <div class="d-flex gap-3 mt-sm-4 mt-3">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col.md-6 col-sm-6">
+            <div class="poster text-center">
+              <h6 class="mx-auto fst-italic text-white">Don't forget to eat healthy food</h6>
+              <div class="image"><img src="image/poster.png" alt="" class="object-fit-contain"></div>
+              <a href="" class="text-white">www.eatflow.com</a>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/lemon-pancake.jpg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart highlight"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h5 class="fw-bold">Fruity Pancake with Orange & Blueberry</h5>
+                <div class="d-flex gap-3 mt-sm-4 mt-3">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/chicken-thigh.jpg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart heart"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h5 class="fw-bold">The Best Easy One Pot Chicken and Rice</h5>
+                <div class="d-flex gap-3 mt-sm-4 mt-3">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/pasta.jpg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart heart"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h5 class="fw-bold">The Creamist Creamy Chicken and Bacon Pasta</h5>
+                <div class="d-flex gap-3 mt-sm-4 mt-3">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Recipe end -->
+
+    <!-- About start -->
+    <section id="about">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 col-md-6 col-sm-12">
+            <div class="text">
+              <h2 class="fw-bold">Everyone can be a chef in their own kitchen</h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, officiis id beatae delectus temporibus
+                molestias ab qui facilis rerum ullam a, nobis similique nesciunt!</p>
+              <button type="button" class="btn bg-black text-white fw-medium">Learn More</button>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-12">
+            <div class="image"><img src="image/chef.png" alt="" class="object-fit-contain"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About end -->
+
+    <!-- Instagram start -->
+    <section id="instagram">
+      <div class="container">
+        <div class="top mx-auto mb-sm-5 mb-4 text-center">
+          <h2 class="fw-bold mb-3">Check out @foodieland on Instagram</h2>
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Incidunt recusandae modi fuga quibusdam. Ducimus,
+            inventore dolorem? Veniam inventore quo dolor!</p>
+        </div>
+        <div class="row gy-4">
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card border-0 text-white pb-3">
+              <div class="d-flex align-items-center justify-content-between p-2">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="brand rounded-circle d-flex align-items-center justify-content-center bg-black px-1"><img
+                      src="image/logo.svg" alt="" class="object-fit-contain"></div>
+                  <div>
+                    <h6 class="small-heading mb-0">Eatflow. <img src="image/blue-tick.png" alt=""
+                        class="object-fit-contain"></h6>
+                    <p class="small-text mb-0">Kolkata, India</p>
+                  </div>
+                </div>
+                <span><i class="fa-solid fa-ellipsis"></i></span>
+              </div>
+              <div id="carouselExampleCaptions" class="carousel slide">
+                <div class="carousel-indicators mb-0">
+                  <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                  <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                  <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="image/post1.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="image/post2.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="image/post3.webp" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                  </div>
+                </div>
+                <button class="carousel-control-prev d-none" type="button" data-bs-target="#carouselExampleCaptions"
+                  data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next d-none" type="button" data-bs-target="#carouselExampleCaptions"
+                  data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+
+              <div class="d-flex justify-content-between p-2">
+                <div class="d-flex gap-2">
+                  <i class="fa-regular fa-heart highlight"></i>
+                  <i class="fa-regular fa-comment highlight"></i>
+                  <i class="fa-regular fa-paper-plane highlight"></i>
+                </div>
+                <i class="fa-regular fa-bookmark highlight"></i>
+              </div>
+              <div class="d-flex gap-1 align-items-center mb-1 px-2">
+                <div class="id"><img src="image/insta-id.jpg" alt="" class="rounded-circle"></div>
+                <p class="small-text mb-0">Liked by <a href="" class="text-white">caring_love</a> and <a href=""
+                    class="text-white">45,678</a></p>
+              </div>
+              <p class="small-text px-2"><a href="" class="text-white">Eatflow,</a> The vegetable dishes need to have
+                certain vitamin for the those people</p>
+              <span class="small-text px-2">August 01</span>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card border-0 text-white pb-3">
+              <div class="d-flex align-items-center justify-content-between p-2">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="brand rounded-circle d-flex align-items-center justify-content-center bg-black px-1"><img
+                      src="image/logo.svg" alt="" class="object-fit-contain"></div>
+                  <div>
+                    <h6 class="small-heading mb-0">Eatflow. <img src="image/blue-tick.png" alt=""
+                        class="object-fit-contain"></h6>
+                    <p class="small-text mb-0">Kolkata, India</p>
+                  </div>
+                </div>
+                <span><i class="fa-solid fa-ellipsis"></i></span>
+              </div>
+              <div id="carouselExampleCaptionsTwo" class="carousel slide">
+                <div class="carousel-indicators mb-0">
+                  <button type="button" data-bs-target="#carouselExampleCaptionsTwo" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                  <button type="button" data-bs-target="#carouselExampleCaptionsTwo" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                  <button type="button" data-bs-target="#carouselExampleCaptionsTwo" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="image/post2.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="image/post3.webp" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="image/post4.webp" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                  </div>
+                </div>
+                <button class="carousel-control-prev d-none" type="button" data-bs-target="#carouselExampleCaptions"
+                  data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next d-none" type="button" data-bs-target="#carouselExampleCaptions"
+                  data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+              
+              <div class="d-flex justify-content-between p-2">
+                <div class="d-flex gap-2">
+                  <i class="fa-regular fa-heart highlight"></i>
+                  <i class="fa-regular fa-comment highlight"></i>
+                  <i class="fa-regular fa-paper-plane highlight"></i>
+                </div>
+                <i class="fa-regular fa-bookmark highlight"></i>
+              </div>
+              <div class="d-flex gap-1 align-items-center mb-1 px-2">
+                <div class="id"><img src="image/insta-id.jpg" alt="" class="rounded-circle"></div>
+                <p class="small-text mb-0">Liked by <a href="" class="text-white">caring_love</a> and <a href=""
+                    class="text-white">45,678</a></p>
+              </div>
+              <p class="small-text px-2"><a href="" class="text-white">Eatflow,</a> The vegetable dishes need to have
+                certain vitamin for the those people</p>
+              <span class="small-text px-2">August 01</span>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card border-0 text-white pb-3">
+              <div class="d-flex align-items-center justify-content-between p-2">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="brand rounded-circle d-flex align-items-center justify-content-center bg-black px-1"><img
+                      src="image/logo.svg" alt="" class="object-fit-contain"></div>
+                  <div>
+                    <h6 class="small-heading mb-0">Eatflow. <img src="image/blue-tick.png" alt=""
+                        class="object-fit-contain"></h6>
+                    <p class="small-text mb-0">Kolkata, India</p>
+                  </div>
+                </div>
+                <span><i class="fa-solid fa-ellipsis"></i></span>
+              </div>
+              <div id="carouselExampleCaptionsThree" class="carousel slide">
+                <div class="carousel-indicators mb-0">
+                  <button type="button" data-bs-target="#carouselExampleCaptionsThree" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                  <button type="button" data-bs-target="#carouselExampleCaptionsThree" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                  <button type="button" data-bs-target="#carouselExampleCaptionsThree" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="image/post3.webp" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="image/post4.webp" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="image/post1.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                  </div>
+                </div>
+                <button class="carousel-control-prev d-none" type="button" data-bs-target="#carouselExampleCaptions"
+                  data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next d-none" type="button" data-bs-target="#carouselExampleCaptions"
+                  data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+              <div class="d-flex justify-content-between p-2">
+                <div class="d-flex gap-2">
+                  <i class="fa-regular fa-heart highlight"></i>
+                  <i class="fa-regular fa-comment highlight"></i>
+                  <i class="fa-regular fa-paper-plane highlight"></i>
+                </div>
+                <i class="fa-regular fa-bookmark highlight"></i>
+              </div>
+              <div class="d-flex gap-1 align-items-center mb-1 px-2">
+                <div class="id"><img src="image/insta-id.jpg" alt="" class="rounded-circle"></div>
+                <p class="small-text mb-0">Liked by <a href="" class="text-white">caring_love</a> and <a href=""
+                    class="text-white">45,678</a></p>
+              </div>
+              <p class="small-text px-2"><a href="" class="text-white">Eatflow,</a> The vegetable dishes need to have
+                certain vitamin for the those people</p>
+              <span class="small-text px-2">August 01</span>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card border-0 text-white pb-3">
+              <div class="d-flex align-items-center justify-content-between p-2">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="brand rounded-circle d-flex align-items-center justify-content-center bg-black px-1"><img
+                      src="image/logo.svg" alt="" class="object-fit-contain"></div>
+                  <div>
+                    <h6 class="small-heading mb-0">Eatflow. <img src="image/blue-tick.png" alt=""
+                        class="object-fit-contain"></h6>
+                    <p class="small-text mb-0">Kolkata, India</p>
+                  </div>
+                </div>
+                <span><i class="fa-solid fa-ellipsis"></i></span>
+              </div>
+              <div id="carouselExampleCaptionsFour" class="carousel slide">
+                <div class="carousel-indicators mb-0">
+                  <button type="button" data-bs-target="#carouselExampleCaptionsFour" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                  <button type="button" data-bs-target="#carouselExampleCaptionsFour" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                  <button type="button" data-bs-target="#carouselExampleCaptionsFour" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="image/post4.webp" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="image/post1.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <img src="image/post2.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                  </div>
+                </div>
+                <button class="carousel-control-prev d-none" type="button" data-bs-target="#carouselExampleCaptions"
+                  data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next d-none" type="button" data-bs-target="#carouselExampleCaptions"
+                  data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+              <div class="d-flex justify-content-between p-2">
+                <div class="d-flex gap-2">
+                  <i class="fa-regular fa-heart highlight"></i>
+                  <i class="fa-regular fa-comment highlight"></i>
+                  <i class="fa-regular fa-paper-plane highlight"></i>
+                </div>
+                <i class="fa-regular fa-bookmark highlight"></i>
+              </div>
+              <div class="d-flex gap-1 align-items-center mb-1 px-2">
+                <div class="id"><img src="image/insta-id.jpg" alt="" class="rounded-circle"></div>
+                <p class="small-text mb-0">Liked by <a href="" class="text-white">caring_love</a> and <a href=""
+                    class="text-white">45,678</a></p>
+              </div>
+              <p class="small-text px-2"><a href="" class="text-white">Eatflow,</a> The vegetable dishes need to have
+                certain vitamin for the those people</p>
+              <span class="small-text px-2">August 01</span>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-5">
+          <button class="btn bg-black text-white" type="submit">Visit Our Instagram <i
+              class="fa-brands fa-instagram"></i></button>
+        </div>
+      </div>
+    </section>
+    <!-- Instagram end -->
+
+    <!-- Recipe two start -->
+    <section id="recipe-two">
+      <div class="container">
+        <div class="row justify-content-between align-items-center mb-sm-5 mb-4">
+          <div class="col-lg-5 col-md-6 col-sm-12">
+            <h2 class="fw-bold">Try this delicious recipe to make your day</h2>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-12">
+            <p class="mb-0">Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem mollitia magnam
+              voluptatem facere voluptate eum. Molestias eius ad asperiores ut unde.</p>
+          </div>
+        </div>
+        <div class="row gy-4">
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/mixed-fruit-salad.webp" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart highlight"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h6 class="fw-bold">Mixed Tropical Fruit Salad with Superfood Boosts</h6>
+                <div class="d-flex gap-3 mt-3 small-text">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/chicken.webp" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart heart"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h6 class="fw-bold">Big and Juicy Roasted Chicken Cheeseburger</h6>
+                <div class="d-flex gap-3 mt-3 small-text">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/fried-rice.jpeg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart highlight"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h6 class="fw-bold">Healthy Japanese Fried Rice with Asparagus</h6>
+                <div class="d-flex gap-3 mt-3 small-text">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/roll.jpg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart heart"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h6 class="fw-bold">Cauliflower Walnut Vegetarian Taco Meat</h6>
+                <div class="d-flex gap-3 mt-3 small-text">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/chicken-salad.jpg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart heart"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h6 class="fw-bold">Rainbow Chicken Salad with Almond Honey Mustard Dressing</h6>
+                <div class="d-flex gap-3 mt-3 small-text">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/spicy-sandwich.jpg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart highlight"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h6 class="fw-bold">Barbeque Spicy Sandwiches with Chips</h6>
+                <div class="d-flex gap-3 mt-3 small-text">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/lettuce-salad.jpg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart heart"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h6 class="fw-bold">Firecracker Vegan Lettuce Wraps-Spicy!</h6>
+                <div class="d-flex gap-3 mt-3 small-text">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative">
+                <img src="image/soup.jpg" alt="" class="rounded-3">
+                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
+                    class="fa-solid fa-heart highlight"></i></div>
+              </div>
+              <div class="bottom px-3 py-4">
+                <h6 class="fw-bold">Chicken Ramen Soup with Mushroom</h6>
+                <div class="d-flex gap-3 mt-3 small-text">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span></div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Recipe two end -->
+    <!-- Inbox start -->
+    <section id="inbox" class="pt-0">
+      <div class="container position-relative bg-body-secondary py-5 rounded-5 overflow-hidden">
+        <div class="content mx-auto text-center position-relative z-1">
+          <h2 class="fw-bold mb-3">Deliciousness to your inbox</h2>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolore sit eos excepturi ipsum illum quos sunt
+            ullam, alias officia perferendis.</p>
+          <form action="" class="d-flex gap-2 p-2 rounded-3 mx-auto bg-white mt-sm-5 mt-4">
+            <input type="email" class="form-control border-0 bg-transparent" id="exampleFormControlInput1"
+              placeholder="Your email address...">
+            <button class="btn bg-black text-white rounded-3" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- Inbox end -->
+  </main>
+  <!-- Main end -->
+  <!-- Footer start -->
+  <footer class="bg-black text-white py-4">
+    <div class="container">
+      <div class="top d-flex align-items-center justify-content-between gap-3 mb-3">
+        <div>
+          <a class="navbar-brand d-block mb-2" href=""><img src="image/logo.svg" alt="" class="object-fit-contain"></a>
+          <p class="mb-0">Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+        </div>
+        <div class="link-wrapper d-flex gap-2">
+          <a href="" class="text-white text-decoration-none">Recipes</a>
+          <a href="" class="text-white text-decoration-none">Blog</a>
+          <a href="" class="text-white text-decoration-none">Contact</a>
+          <a href="" class="text-white text-decoration-none">About us</a>
+        </div>
+      </div>
+      <div class="d-flex justify-content-between align-items-center small-text">
+        <p class="mb-0">&copy; 2025 Eatflow, Powered by <a href="" class="highlight">Eatflow</a></p>
+        <div class="d-flex gap-2 text-black">
+          <a href="" class="text-white"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="" class="text-white"><i class="fa-brands fa-instagram"></i></a>
+          <a href="" class="text-white"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- Footer end -->
+  <!-- Bootstrap link -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

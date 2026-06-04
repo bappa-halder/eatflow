@@ -1,0 +1,70 @@
+@media (max-width: 768px){
+    section{
+        padding: 60px 0;
+    }
+    
+    p{
+        font-size: 14px;
+    }
+    h5, h5{
+    font-size: 1.1rem !important;
+}
+/* Nav satrt */
+.navbar-brand{
+        max-width: 135px;
+    }
+    /* Nav end */
+/* About start */
+#about .text{
+    max-width: none;
+}
+#about .image{
+    height: 400px;
+}
+/* About end */
+/* Footer start */
+footer .top{
+    flex-direction: column;
+    align-items: start !important;
+}
+footer .top .link-wrapper{
+    flex-direction: column;
+}
+/* Footer end */
+}
+@media (max-width: 576px){
+    section{
+        padding: 40px 0;
+    }
+    /* Banner start */
+    #banner .video{
+        padding: 8px 12px;
+    }
+    .btn{
+        font-size: 14px !important;
+    }
+    /* Banner end */
+    /* Recipe start */
+    .recipe-card .image{
+        height: 200px;
+    }
+    /* Recipe end */
+    /* About start */
+    #about .image{
+    height: 300px;
+}
+/* About end */
+/* Inbox start */
+#inbox .container::before{
+    width: 150px;
+    height: 150px;
+}
+#inbox .container::after{
+    width: 150px;
+    height: 150px;
+}
+#inbox .content form{
+    width: 100%;
+}
+/* Inbox end */
+}
