@@ -1,238 +1,334 @@
-:root{
+:root {
     --primary-color: #FB5629;
 }
-html, body{
+
+html,
+body {
     font-family: "Montserrat", sans-serif !important;
 }
-section{
+
+section {
     padding: 90px 0;
 }
-.container{
+
+.container {
     max-width: 1464px !important;
 }
-img{
+
+img {
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
-p{
+
+p {
     font-weight: 500 !important;
 }
-.btn:hover{
+
+.btn:hover {
     background-color: #fff !important;
     border-color: var(--primary-color) !important;
     color: var(--primary-color) !important;
 }
-a{
+
+a {
     transition: 0.15s ease-in-out;
 }
-a:hover{
+
+a:hover {
     color: var(--primary-color) !important;
 }
+
 /* Navbar start */
-.navbar-brand{
+.navbar-brand {
     max-width: 200px;
 }
-.navbar-nav{
+
+.navbar-nav {
     width: 85%;
 }
-.nav-item .active{
+
+.nav-item .active {
     color: var(--primary-color) !important;
 }
-.navbar .right{
+
+.navbar .right {
     width: 15%;
 }
-.navbar .navbar-toggler:focus{
+
+.navbar .navbar-toggler:focus {
     box-shadow: none;
 }
-.navbar-toggler .open{
+
+.navbar-toggler .open {
     display: block;
 }
-.navbar-toggler .close{
+
+.navbar-toggler .close {
     display: none;
 }
+
 .navbar-toggler[aria-expanded="true"] .open {
     display: none;
 }
+
 .navbar-toggler[aria-expanded="true"] .close {
     display: block;
 }
+
 /* Navbar end */
 /* Banner start */
-#banner{
+#banner {
     padding: 0 0;
 }
-#banner .container{
+
+#banner .container {
     height: 100%;
 }
-#banner .carousel-item{
+
+#banner .carousel-item {
     height: 100%;
     background-image: url(../image/banner.jpg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
 }
-#banner .carousel-inner{
+
+#banner .carousel-inner {
     height: 100vh;
 }
-.banner-text{
+
+.banner-text {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
     left: 12px;
     max-width: 500px;
 }
-#banner .recipe{
+
+#banner .recipe {
     max-width: 160px;
 }
-#banner .recipe img{
+
+#banner .recipe img {
     width: 30px;
     height: 30px;
 }
-.highlight{
+
+.highlight {
     color: var(--primary-color);
 }
-#banner .people .image{
+
+#banner .people .image {
     width: 50px;
     height: 50px;
 }
-#banner .carousel-control-wrapper{
+
+#banner .carousel-control-wrapper {
     position: absolute;
     right: 10%;
     bottom: 10%;
 }
-#banner .video{
+
+#banner .video {
     padding: 12px 15px;
 }
-#banner button{
+
+#banner .video button {
+    color: rgba(13, 110, 253, 1);
+}
+
+#banner .video button:hover {
+    color: var(--primary-color) !important;
+}
+
+#banner button {
     width: 20px;
     height: 20px;
 }
-.carousel-control-prev-icon{
+
+.carousel-control-prev-icon {
     transform: rotate(180deg);
 }
-.carousel-control-next-icon{
+
+.carousel-control-next-icon {
     transform: rotate(180deg);
 }
+
 /* Banner end */
-/* Catagory start */
-#catagory .catagory-card1{
+/* Category start */
+#category .category-card1 {
     background-color: #f9eae4;
 }
-#catagory .catagory-card2{
+
+#category .category-card2 {
     background-color: #d9eaec;
 }
-#catagory .catagory-card3{
+
+#category .category-card3 {
     background-color: #ebead9;
 }
-#catagory .catagory-card4{
+
+#category .category-card4 {
     background-color: #ede8e8;
 }
-#catagory .catagory-card5{
+
+#category .category-card5 {
     background-color: #bef5d9;
 }
-#catagory .catagory-card6{
+
+#category .category-card6 {
     background-color: #f1eff0;
 }
-#catagory .image{
+
+#category .image {
     height: 80px;
 }
+
 /* Catagory end */
 /* Recipe start */
-#recipe{
+#recipe {
     background-color: aliceblue;
 }
-#recipe .top{
+
+#recipe .top {
     max-width: 700px;
 }
-.recipe-card{
+
+.recipe-card {
     height: 100%;
 }
-.recipe-card .fav{
+
+.recipe-card .image img {
+    transition: 0.5s ease;
+}
+
+.recipe-card:hover .image img {
+    transform: scale(1.1);
+}
+
+.recipe-card a:has(h3) {
+    color: #06061c;
+}
+
+.recipe-card a:has(h3):hover {
+    color: #06061c !important;
+}
+
+.recipe-card .fav {
     position: absolute;
     width: 30px;
     height: 30px;
     top: 15px;
     right: 15px;
 }
-.recipe-card .image{
+
+.fav i {
+    color: white;
+}
+
+.fav.active i {
+    color: red;
+}
+
+.recipe-card .image {
     height: 250px;
 }
-.heart{
+
+.heart {
     color: #dde9e9;
 }
-#recipe .poster{
+
+#recipe .poster {
     height: 100%;
     background: linear-gradient(#85D8CE, #085078);
     align-content: center;
 }
-#recipe .poster h6{
+
+#recipe .poster h6 {
     max-width: 200px;
 }
-#recipe .poster .image{
+
+#recipe .poster .image {
     height: 200px;
 }
+
 /* Recipe end */
 /* About start */
-#about .text{
+#about .text {
     max-width: 550px;
 }
-#about .image{
+
+#about .image {
     height: 500px;
 }
+
 /* About end */
 /* Instagram start */
-#instagram{
+#instagram {
     background-color: aliceblue;
 }
-#instagram .top{
+
+#instagram .top {
     max-width: 800px;
 }
-#instagram .card{
+
+#instagram .card {
     background-color: #06061c;
 }
-#instagram .card .brand{
+
+#instagram .card .brand {
     width: 40px;
     height: 40px;
 }
-#instagram .card h6 img{
+
+#instagram .card h6 img {
     width: 10px;
     height: 10px;
 }
-#instagram .carousel .carousel-item{
+
+#instagram .carousel .carousel-item {
     height: 250px;
 }
-#instagram .carousel .carousel-indicators{
+
+#instagram .carousel .carousel-indicators {
     bottom: -30px !important;
 }
-#instagram .carousel .carousel-indicators button{
+
+#instagram .carousel .carousel-indicators button {
     width: 6px !important;
     height: 6px !important;
     border-radius: 50% !important;
     background-color: #fff !important;
     opacity: 1 !important;
 }
-#instagram .carousel .carousel-indicators .active{
+
+#instagram .carousel .carousel-indicators .active {
     background-color: var(--primary-color) !important;
 }
-#instagram .card .id{
+
+#instagram .card .id {
     width: 25px;
     height: 25px;
 }
-.small-heading{
+
+.small-heading {
     font-size: 14px;
 }
-.small-text{
+
+.small-text {
     font-size: 12px;
 }
+
 /* Instagram end */
 /* Recipe two start */
-#recipe-two .recipe-card .image{
+#recipe-two .recipe-card .image {
     height: 200px;
 }
+
 /* Recipe two end */
 /* Inbox start */
-#inbox .container::before{
+#inbox .container::before {
     content: "";
     position: absolute;
     width: 250px;
@@ -244,7 +340,8 @@ a:hover{
     left: 0;
     bottom: 0;
 }
-#inbox .container::after{
+
+#inbox .container::after {
     content: "";
     position: absolute;
     width: 250px;
@@ -256,15 +353,19 @@ a:hover{
     right: 0;
     bottom: 0;
 }
-#inbox .content{
+
+#inbox .content {
     max-width: 550px;
 }
-#inbox .content form{
+
+#inbox .content form {
     width: 80%;
 }
+
 /* Inbox end */
 /* Footer start */
-footer .navbar-brand{
+footer .navbar-brand {
     max-width: 120px;
 }
+
 /* Footer end */

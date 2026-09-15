@@ -27,16 +27,17 @@
   <header>
     <nav class="navbar navbar-expand-md bg-black">
       <div class="container">
-        <a class="navbar-brand" href=""><img src="image/logo.svg" alt="" class="object-fit-contain"></a>
+        <a class="navbar-brand" href="/" aria-label="eatflow - Home"><img src="image/logo.svg" alt="eatflow"
+            class="object-fit-contain"></a>
         <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
           aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <i class="fa-solid fa-bars open"></i>
-          <i class="fa-solid fa-xmark close"></i>
+          <i class="fa-solid fa-bars open" aria-hidden="true"></i>
+          <i class="fa-solid fa-xmark close" aria-hidden="true"></i>
         </button>
         <div class="collapse navbar-collapse " id="navbarNav">
           <ul class="navbar-nav justify-content-center">
             <li class="nav-item">
-              <a class="nav-link text-white active" aria-current="page" href="">Home</a>
+              <a class="nav-link text-white active" aria-current="page" href="/">Home</a>
             </li>
             <li class="nav-item">
               <a class="nav-link text-white" href="#recipe">Recipes</a>
@@ -52,9 +53,12 @@
             </li>
           </ul>
           <div class="right d-flex gap-3">
-            <a href="" class="text-white"><i class="fa-brands fa-facebook-f"></i></a>
-            <a href="" class="text-white"><i class="fa-brands fa-instagram"></i></a>
-            <a href="" class="text-white"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Follow us on Facebook" rel="noopener" class="text-white"><i
+                class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Follow us on Instagram" rel="noopener" class="text-white"><i
+                class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Follow us on X" rel="noopener" class="text-white"><i class="fa-brands fa-x-twitter"
+                aria-hidden="true"></i></a>
           </div>
         </div>
       </div>
@@ -73,7 +77,7 @@
               <div class="banner-text text-white">
                 <div
                   class="recipe d-flex justify-content-center align-items-center gap-2 bg-dark text-white py-1 px-2 rounded-pill mb-3">
-                  <img src="image/recipe.png" alt="" class="object-fit-contain"> <span class="fw-bold">Hot
+                  <img src="image/recipe.png" alt="recipes" class="object-fit-contain"> <span class="fw-bold">Hot
                     Recipes</span>
                 </div>
                 <h1 class="fw-bold mb-3">Enjoy <span class="highlight">Healthy</span> and <span
@@ -82,23 +86,25 @@
                   Tempore, quo repellat dicta sint consequatur consequuntur!</p>
                 <div class="d-flex gap-3 mt-4">
                   <div class="d-flex align-items-center gap-2 bg-dark py-1 px-2 rounded-pill"><i
-                      class="fa-solid fa-stopwatch"></i> 30 Minutes</div>
+                      class="fa-solid fa-stopwatch" aria-hidden="true"></i> 30 Minutes</div>
                   <div class="d-flex align-items-center gap-2 bg-dark py-1 px-2 rounded-pill"><i
                       class="fa-solid fa-utensils"></i> Chicken</div>
                 </div>
-                <div class="d-flex align-items-center gap-3 mt-5 justify-content-between flex-wrap">
+                <div class="d-flex align-items-center gap-5 mt-5 justify-content-between flex-wrap">
                   <div class="people d-flex align-items-center gap-2">
                     <div class="image">
-                      <img src="image/chef-small.png" alt="" class="rounded-circle">
+                      <img src="image/chef-small.png" alt="chef" class="rounded-circle">
                     </div>
                     <div>
                       <h6 class="fw-bold mb-1">John Smith</h6>
-                      <p class="mb-0">01 August 2025</p>
+                      <time datetime="2025-08-01" class="mb-0">01 August 2025</time>
                     </div>
                   </div>
                   <div
                     class="video d-flex gap-2 align-items-center justify-content-center bg-white rounded-5 text-black fw-bold">
-                    <span>View Recipes</span> <a href=""><i class="fa-solid fa-circle-play fs-3"></i></a>
+                    <span>View Recipes</span> <button
+                      class="border-0 outline-0 bg-transparent d-flex align-items-center justify-content-center"><i
+                        class="fa-solid fa-circle-play fs-3"></i></button>
                   </div>
                 </div>
               </div>
@@ -109,7 +115,7 @@
               <div class="banner-text text-white">
                 <div
                   class="recipe d-flex justify-content-center align-items-center gap-2 bg-dark text-white py-1 px-2 rounded-pill mb-3">
-                  <img src="image/recipe.png" alt="" class="object-fit-contain"> <span class="fw-bold">Hot
+                  <img src="image/recipe.png" alt="recipe" class="object-fit-contain"> <span class="fw-bold">Hot
                     Recipes</span>
                 </div>
                 <h1 class="fw-bold mb-3">Enjoy <span class="highlight">Healthy</span> and <span
@@ -118,23 +124,25 @@
                   Tempore, quo repellat dicta sint consequatur consequuntur!</p>
                 <div class="d-flex gap-3 mt-4">
                   <div class="d-flex align-items-center gap-2 bg-dark py-1 px-2 rounded-pill"><i
-                      class="fa-solid fa-stopwatch"></i> 30 Minutes</div>
+                      class="fa-solid fa-stopwatch" aria-hidden="true"></i> 30 Minutes</div>
                   <div class="d-flex align-items-center gap-2 bg-dark py-1 px-2 rounded-pill"><i
                       class="fa-solid fa-utensils"></i> Chicken</div>
                 </div>
-                <div class="d-flex align-items-center gap-3 mt-5 justify-content-between flex-wrap">
+                <div class="d-flex align-items-center gap-5 mt-5 justify-content-between flex-wrap">
                   <div class="people d-flex align-items-center gap-2">
                     <div class="image">
-                      <img src="image/chef-small.png" alt="" class="rounded-circle">
+                      <img src="image/chef-small.png" alt="chef" class="rounded-circle">
                     </div>
                     <div>
                       <h6 class="fw-bold mb-1">John Smith</h6>
-                      <p class="mb-0">01 August 2025</p>
+                      <time datetime="2025-08-01" class="mb-0">01 August 2025</time>
                     </div>
                   </div>
                   <div
                     class="video d-flex gap-2 align-items-center justify-content-center bg-white rounded-5 text-black fw-bold">
-                    <span>View Recipes</span> <a href=""><i class="fa-solid fa-circle-play fs-3"></i></a>
+                    <span>View Recipes</span> <button
+                      class="border-0 outline-0 bg-transparent d-flex align-items-center justify-content-center"><i
+                        class="fa-solid fa-circle-play fs-3"></i></button>
                   </div>
                 </div>
               </div>
@@ -145,7 +153,7 @@
               <div class="banner-text text-white">
                 <div
                   class="recipe d-flex justify-content-center align-items-center gap-2 bg-dark text-white py-1 px-2 rounded-pill mb-3">
-                  <img src="image/recipe.png" alt="" class="object-fit-contain"> <span class="fw-bold">Hot
+                  <img src="image/recipe.png" alt="recipe" class="object-fit-contain"> <span class="fw-bold">Hot
                     Recipes</span>
                 </div>
                 <h1 class="fw-bold mb-3">Enjoy <span class="highlight">Healthy</span> and <span
@@ -154,23 +162,25 @@
                   Tempore, quo repellat dicta sint consequatur consequuntur!</p>
                 <div class="d-flex gap-3 mt-4">
                   <div class="d-flex align-items-center gap-2 bg-dark py-1 px-2 rounded-pill"><i
-                      class="fa-solid fa-stopwatch"></i> 30 Minutes</div>
+                      class="fa-solid fa-stopwatch" aria-hidden="true"></i> 30 Minutes</div>
                   <div class="d-flex align-items-center gap-2 bg-dark py-1 px-2 rounded-pill"><i
                       class="fa-solid fa-utensils"></i> Chicken</div>
                 </div>
-                <div class="d-flex align-items-center gap-3 mt-5 justify-content-between flex-wrap">
+                <div class="d-flex align-items-center gap-5 mt-5 justify-content-between flex-wrap">
                   <div class="people d-flex align-items-center gap-2">
                     <div class="image">
-                      <img src="image/chef-small.png" alt="" class="rounded-circle">
+                      <img src="image/chef-small.png" alt="chef" class="rounded-circle">
                     </div>
                     <div>
                       <h6 class="fw-bold mb-1">John Smith</h6>
-                      <p class="mb-0">01 August 2025</p>
+                      <time datetime="2025-08-01" class="mb-0">01 August 2025</time>
                     </div>
                   </div>
                   <div
                     class="video d-flex gap-2 align-items-center justify-content-center bg-white rounded-5 text-black fw-bold">
-                    <span>View Recipes</span> <a href=""><i class="fa-solid fa-circle-play fs-3"></i></a>
+                    <span>View Recipes</span> <button
+                      class="border-0 outline-0 bg-transparent d-flex align-items-center justify-content-center"><i
+                        class="fa-solid fa-circle-play fs-3"></i></button>
                   </div>
                 </div>
               </div>
@@ -195,47 +205,47 @@
     <!-- Banner end -->
 
     <!-- Catagory start -->
-    <section id="catagory">
+    <section id="category">
       <div class="container">
         <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-sm-5 mb-4">
-          <h2 class="fw-bold mb-0">Catagories</h2>
-          <button type="button" class="btn bg-info-subtle fw-semibold">View All Catagories</button>
+          <h2 class="fw-bold mb-0">Categories</h2>
+          <button type="button" class="btn bg-info-subtle fw-semibold">View All Categories</button>
         </div>
         <div class="row gy-4">
           <div class="col-lg-2 col-md-3 col-sm-4">
-            <div class="catagory-card1 d-flex flex-column align-items-center p-3 rounded-4">
-              <div class="image mb-3"><img src="image/sushi.png" alt="" class="object-fit-contain"></div>
-              <h6 class="fw-bold">Breakfast</h6>
+            <div class="category-card1 d-flex flex-column align-items-center p-3 rounded-4">
+              <div class="image mb-3"><img src="image/sushi.png" alt="sushi" class="object-fit-contain"></div>
+              <h3 class="fw-bold fs-6">Breakfast</h3>
             </div>
           </div>
           <div class="col-lg-2 col-md-3 col-sm-4">
-            <div class="catagory-card2 d-flex flex-column align-items-center p-3 rounded-4">
-              <div class="image mb-3"><img src="image/lettuce.png" alt="" class="object-fit-contain"></div>
-              <h6 class="fw-bold">Vegan</h6>
+            <div class="category-card2 d-flex flex-column align-items-center p-3 rounded-4">
+              <div class="image mb-3"><img src="image/lettuce.png" alt="lettuce" class="object-fit-contain"></div>
+              <h3 class="fw-bold fs-6">Vegan</h3>
             </div>
           </div>
           <div class="col-lg-2 col-md-3 col-sm-4">
-            <div class="catagory-card3 d-flex flex-column align-items-center p-3 rounded-4">
-              <div class="image mb-3"><img src="image/meat.png" alt="" class="object-fit-contain"></div>
-              <h6 class="fw-bold">Meat</h6>
+            <div class="category-card3 d-flex flex-column align-items-center p-3 rounded-4">
+              <div class="image mb-3"><img src="image/meat.png" alt="meat" class="object-fit-contain"></div>
+              <h3 class="fw-bold fs-6">Meat</h3>
             </div>
           </div>
           <div class="col-lg-2 col-md-3 col-sm-4">
-            <div class="catagory-card4 d-flex flex-column align-items-center p-3 rounded-4">
-              <div class="image mb-3"><img src="image/cake.png" alt="" class="object-fit-contain"></div>
-              <h6 class="fw-bold">Dessert</h6>
+            <div class="category-card4 d-flex flex-column align-items-center p-3 rounded-4">
+              <div class="image mb-3"><img src="image/cake.png" alt="cake" class="object-fit-contain"></div>
+              <h3 class="fw-bold fs-6">Dessert</h3>
             </div>
           </div>
           <div class="col-lg-2 col-md-3 col-sm-4">
-            <div class="catagory-card5 d-flex flex-column align-items-center p-3 rounded-4">
-              <div class="image mb-3"><img src="image/sandwich.webp" alt="" class="object-fit-contain"></div>
-              <h6 class="fw-bold">Lunch</h6>
+            <div class="category-card5 d-flex flex-column align-items-center p-3 rounded-4">
+              <div class="image mb-3"><img src="image/sandwich.png" alt="sandwich" class="object-fit-contain"></div>
+              <h3 class="fw-bold fs-6">Lunch</h3>
             </div>
           </div>
           <div class="col-lg-2 col-md-3 col-sm-4">
-            <div class="catagory-card6 d-flex flex-column align-items-center p-3 rounded-4">
-              <div class="image mb-3"><img src="image/chocolate.png" alt="" class="object-fit-contain"></div>
-              <h6 class="fw-bold">Chocolate</h6>
+            <div class="category-card6 d-flex flex-column align-items-center p-3 rounded-4">
+              <div class="image mb-3"><img src="image/chocolate.png" alt="chocolate" class="object-fit-contain"></div>
+              <h3 class="fw-bold fs-6">Chocolate</h3>
             </div>
           </div>
         </div>
@@ -254,13 +264,40 @@
         <div class="row gy-4">
           <div class="col-lg-4 col-md-6 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/burger.jpg" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart highlight"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/burger.jpg" alt="burger">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h5 class="fw-bold">Big and Juicy Wagyu Beef Cheeseburger</h5>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Big and Juicy Wagyu Beef Cheeseburger</h3>
+                </a>
+                <div class="d-flex gap-3 mt-sm-4 mt-3">
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
+                    <span>30 Minutes</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
+                    <span>Chicken</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6">
+            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/fish.webp" alt="fish">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
+              </div>
+              <div class="bottom px-3 py-4">
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Fresh Lime Roasted Salmon with Ginger Sauce</h3>
+                </a>
                 <div class="d-flex gap-3 mt-sm-4 mt-3">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -274,13 +311,16 @@
           </div>
           <div class="col-lg-4 col-md-6 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/fish.webp" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart heart"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/pancake.jpg" alt="pancake">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h5 class="fw-bold">Fresh Lime Roasted Salmon with Ginger Sauce</h5>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Strawberry Oatmeal Pancake with Honey Syrup</h3>
+                </a>
                 <div class="d-flex gap-3 mt-sm-4 mt-3">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -294,13 +334,16 @@
           </div>
           <div class="col-lg-4 col-md-6 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/pancake.jpg" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart heart"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/salad.jpg" alt="salad">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h5 class="fw-bold">Strawberry Oatmeal Pancake with Honey Syrup</h5>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Fresh and Healthy Mixed Mayonnaise Salad</h3>
+                </a>
                 <div class="d-flex gap-3 mt-sm-4 mt-3">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -314,13 +357,16 @@
           </div>
           <div class="col-lg-4 col-md-6 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/salad.jpg" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart highlight"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/meatball.webp" alt="meatball">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h5 class="fw-bold">Fresh and Healthy Mixed Mayonnaise Salad</h5>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Chicken Meatballs with Cream Cheese</h3>
+                </a>
                 <div class="d-flex gap-3 mt-sm-4 mt-3">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -333,26 +379,6 @@
             </div>
           </div>
           <div class="col-lg-4 col-md-6 col-sm-6">
-            <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/meatball.webp" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart highlight"></i></div>
-              </div>
-              <div class="bottom px-3 py-4">
-                <h5 class="fw-bold">Chicken Meatballs with Cream Cheese</h5>
-                <div class="d-flex gap-3 mt-sm-4 mt-3">
-                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
-                    <span>30 Minutes</span>
-                  </div>
-                  <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-utensils"></i>
-                    <span>Chicken</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col.md-6 col-sm-6">
             <div class="poster text-center">
               <h6 class="mx-auto fst-italic text-white">Don't forget to eat healthy food</h6>
               <div class="image"><img src="image/poster.png" alt="" class="object-fit-contain"></div>
@@ -361,13 +387,16 @@
           </div>
           <div class="col-lg-4 col-md-6 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/lemon-pancake.jpg" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart highlight"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/lemon-pancake.jpg" alt="lemon-pancake">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h5 class="fw-bold">Fruity Pancake with Orange & Blueberry</h5>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Fruity Pancake with Orange & Blueberry</h3>
+                </a>
                 <div class="d-flex gap-3 mt-sm-4 mt-3">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -381,13 +410,16 @@
           </div>
           <div class="col-lg-4 col-md-6 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/chicken-thigh.jpg" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart heart"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/chicken-thigh.jpg" alt="chicken-thigh">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h5 class="fw-bold">The Best Easy One Pot Chicken and Rice</h5>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">The Best Easy One Pot Chicken and Rice</h3>
+                </a>
                 <div class="d-flex gap-3 mt-sm-4 mt-3">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -401,13 +433,16 @@
           </div>
           <div class="col-lg-4 col-md-6 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/pasta.webp" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart heart"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/pasta.webp" alt="pasta">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h5 class="fw-bold">The Creamist Creamy Chicken and Bacon Pasta</h5>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">The Creamist Creamy Chicken and Bacon Pasta</h3>
+                </a>
                 <div class="d-flex gap-3 mt-sm-4 mt-3">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -454,13 +489,13 @@
         </div>
         <div class="row gy-4">
           <div class="col-lg-3 col-md-4 col-sm-6">
-            <div class="card border-0 text-white pb-3">
+            <article class="card border-0 text-white pb-3">
               <div class="d-flex align-items-center justify-content-between p-2">
                 <div class="d-flex align-items-center gap-2">
                   <div class="brand rounded-circle d-flex align-items-center justify-content-center bg-black px-1"><img
-                      src="image/logo.svg" alt="" class="object-fit-contain"></div>
+                      src="image/logo.svg" alt="eatflow" class="object-fit-contain"></div>
                   <div>
-                    <h6 class="small-heading mb-0">Eatflow. <img src="image/blue-tick.png" alt=""
+                    <h6 class="small-heading mb-0">Eatflow. <img src="image/blue-tick.png" alt="blue-tick"
                         class="object-fit-contain"></h6>
                     <p class="small-text mb-0">Kolkata, India</p>
                   </div>
@@ -521,16 +556,16 @@
               <p class="small-text px-2"><a href="" class="text-white">Eatflow,</a> The vegetable dishes need to have
                 certain vitamin for the those people</p>
               <span class="small-text px-2">August 01</span>
-            </div>
+            </article>
           </div>
           <div class="col-lg-3 col-md-4 col-sm-6">
-            <div class="card border-0 text-white pb-3">
+            <article class="card border-0 text-white pb-3">
               <div class="d-flex align-items-center justify-content-between p-2">
                 <div class="d-flex align-items-center gap-2">
                   <div class="brand rounded-circle d-flex align-items-center justify-content-center bg-black px-1"><img
-                      src="image/logo.svg" alt="" class="object-fit-contain"></div>
+                      src="image/logo.svg" alt="eatflow" class="object-fit-contain"></div>
                   <div>
-                    <h6 class="small-heading mb-0">Eatflow. <img src="image/blue-tick.png" alt=""
+                    <h6 class="small-heading mb-0">Eatflow. <img src="image/blue-tick.png" alt="blue-tick"
                         class="object-fit-contain"></h6>
                     <p class="small-text mb-0">Kolkata, India</p>
                   </div>
@@ -591,16 +626,16 @@
               <p class="small-text px-2"><a href="" class="text-white">Eatflow,</a> The vegetable dishes need to have
                 certain vitamin for the those people</p>
               <span class="small-text px-2">August 01</span>
-            </div>
+            </article>
           </div>
           <div class="col-lg-3 col-md-4 col-sm-6">
-            <div class="card border-0 text-white pb-3">
+            <article class="card border-0 text-white pb-3">
               <div class="d-flex align-items-center justify-content-between p-2">
                 <div class="d-flex align-items-center gap-2">
                   <div class="brand rounded-circle d-flex align-items-center justify-content-center bg-black px-1"><img
-                      src="image/logo.svg" alt="" class="object-fit-contain"></div>
+                      src="image/logo.svg" alt="eatflow" class="object-fit-contain"></div>
                   <div>
-                    <h6 class="small-heading mb-0">Eatflow. <img src="image/blue-tick.png" alt=""
+                    <h6 class="small-heading mb-0">Eatflow. <img src="image/blue-tick.png" alt="blue-tick"
                         class="object-fit-contain"></h6>
                     <p class="small-text mb-0">Kolkata, India</p>
                   </div>
@@ -660,16 +695,16 @@
               <p class="small-text px-2"><a href="" class="text-white">Eatflow,</a> The vegetable dishes need to have
                 certain vitamin for the those people</p>
               <span class="small-text px-2">August 01</span>
-            </div>
+            </article>
           </div>
           <div class="col-lg-3 col-md-4 col-sm-6">
-            <div class="card border-0 text-white pb-3">
+            <article class="card border-0 text-white pb-3">
               <div class="d-flex align-items-center justify-content-between p-2">
                 <div class="d-flex align-items-center gap-2">
                   <div class="brand rounded-circle d-flex align-items-center justify-content-center bg-black px-1"><img
-                      src="image/logo.svg" alt="" class="object-fit-contain"></div>
+                      src="image/logo.svg" alt="eatflow" class="object-fit-contain"></div>
                   <div>
-                    <h6 class="small-heading mb-0">Eatflow. <img src="image/blue-tick.png" alt=""
+                    <h6 class="small-heading mb-0">Eatflow. <img src="image/blue-tick.png" alt="blue-tick"
                         class="object-fit-contain"></h6>
                     <p class="small-text mb-0">Kolkata, India</p>
                   </div>
@@ -729,7 +764,7 @@
               <p class="small-text px-2"><a href="" class="text-white">Eatflow,</a> The vegetable dishes need to have
                 certain vitamin for the those people</p>
               <span class="small-text px-2">August 01</span>
-            </div>
+            </article>
           </div>
         </div>
         <div class="text-center mt-5">
@@ -755,13 +790,16 @@
         <div class="row gy-4">
           <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/mixed-fruit-salad.webp" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart highlight"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/mixed-fruit-salad.webp" alt="mixed-fruit-salad">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h6 class="fw-bold">Mixed Tropical Fruit Salad with Superfood Boosts</h6>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Mixed Tropical Fruit Salad with Superfood Boosts</h3>
+                </a>
                 <div class="d-flex gap-3 mt-3 small-text">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -775,13 +813,16 @@
           </div>
           <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/chicken.webp" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart heart"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/chicken.webp" alt="chicken">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h6 class="fw-bold">Big and Juicy Roasted Chicken Cheeseburger</h6>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Big and Juicy Roasted Chicken Cheeseburger</h3>
+                </a>
                 <div class="d-flex gap-3 mt-3 small-text">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -795,13 +836,16 @@
           </div>
           <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/fried-rice.jpeg" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart highlight"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/fried-rice.jpeg" alt="fried-rice">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h6 class="fw-bold">Healthy Japanese Fried Rice with Asparagus</h6>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Healthy Japanese Fried Rice with Asparagus</h3>
+                </a>
                 <div class="d-flex gap-3 mt-3 small-text">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -815,13 +859,16 @@
           </div>
           <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/roll.webp" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart heart"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/roll.webp" alt="roll">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h6 class="fw-bold">Cauliflower Walnut Vegetarian Taco Meat</h6>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Cauliflower Walnut Vegetarian Taco Meat</h3>
+                </a>
                 <div class="d-flex gap-3 mt-3 small-text">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -835,13 +882,16 @@
           </div>
           <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/chicken-salad.webp" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart heart"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/chicken-salad.webp" alt="chicken-salad">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey">
+                  <i class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h6 class="fw-bold">Rainbow Chicken Salad with Almond Honey Mustard Dressing</h6>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Rainbow Chicken Salad with Almond Honey Mustard Dressing</h3>
+                </a>
                 <div class="d-flex gap-3 mt-3 small-text">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -855,13 +905,16 @@
           </div>
           <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/spicy-sandwich.webp" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart highlight"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/spicy-sandwich.webp" alt="spicy-sandwich">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h6 class="fw-bold">Barbeque Spicy Sandwiches with Chips</h6>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Barbeque Spicy Sandwiches with Chips</h3>
+                </a>
                 <div class="d-flex gap-3 mt-3 small-text">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -875,13 +928,16 @@
           </div>
           <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/lettuce-salad.jpg" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart heart"></i></div>
+              <div class="image position-relative rounded-3">
+                <img src="image/lettuce-salad.jpg" alt="lettuce-salad">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h6 class="fw-bold">Firecracker Vegan Lettuce Wraps-Spicy!</h6>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Firecracker Vegan Lettuce Wraps-Spicy!</h3>
+                </a>
                 <div class="d-flex gap-3 mt-3 small-text">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -895,13 +951,16 @@
           </div>
           <div class="col-lg-3 col-md-4 col-sm-6">
             <div class="recipe-card border-0 rounded-3 bg-body-secondary">
-              <div class="image position-relative">
-                <img src="image/soup.jpg" alt="" class="rounded-3">
-                <div class="fav rounded-circle d-flex align-items-center justify-content-center bg-white"><i
-                    class="fa-solid fa-heart highlight"></i></div>
+              <div class="image position-relative rounded-3 overflow-hidden">
+                <img src="image/soup.jpg" alt="soup">
+                <button
+                  class="fav rounded-circle d-flex align-items-center justify-content-center border-0 outline-0 bg-grey"><i
+                    class="fa-solid fa-heart"></i></button>
               </div>
               <div class="bottom px-3 py-4">
-                <h6 class="fw-bold">Chicken Ramen Soup with Mushroom</h6>
+                <a href="/" class="text-decoration-none">
+                  <h3 class="fw-bold fs-5">Chicken Ramen Soup with Mushroom</h3>
+                </a>
                 <div class="d-flex gap-3 mt-3 small-text">
                   <div class="d-flex align-items-center gap-2 rounded-pill"><i class="fa-solid fa-stopwatch"></i>
                     <span>30 Minutes</span>
@@ -950,8 +1009,8 @@
           <a href="" class="text-white text-decoration-none">About us</a>
         </div>
       </div>
-      <div class="d-flex justify-content-between align-items-center small-text">
-        <p class="mb-0">&copy; 2025 Eatflow, Powered by <a href="" class="highlight">Eatflow</a></p>
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 small-text">
+        <p class="mb-0 text-nowrap">&copy; 2025 Eatflow, Powered by <a href="" class="highlight">Eatflow</a></p>
         <div class="d-flex gap-2 text-black">
           <a href="" class="text-white"><i class="fa-brands fa-facebook-f"></i></a>
           <a href="" class="text-white"><i class="fa-brands fa-instagram"></i></a>
@@ -965,6 +1024,9 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
     crossorigin="anonymous"></script>
+
+  <!-- Custom js -->
+  <script src="script.js"></script>
 </body>
 
 </html>
